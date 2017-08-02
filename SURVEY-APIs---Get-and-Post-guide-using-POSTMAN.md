@@ -75,3 +75,20 @@ Navigate to the Body tab below the request url and enter:
 ]`
 
 ![](http://i.imgur.com/hBkTZkL.png)
+
+
+***
+
+* To send the survey, you can do a post containing a list of phone numbers you would like the survey to be sent to. To do this, in the url request field enter: 
+
+<ngrok_url>/api/surveys/{surveyId}/phonenumbers
+
+Navigate to the Body tab below the request url and enter: 
+
+'[
+   "+19195555555",
+   "+15159999999"
+]'
+
+![](http://i.imgur.com/edcmQRZ.png)
+
