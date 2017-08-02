@@ -9,10 +9,7 @@
 Navigate to the Body tab below the request url and enter: 
 
 `{
-    
     "surveyName": "survey_name",
-
     "phoneNumber": "survey_phone_number"
-
 }`
 
