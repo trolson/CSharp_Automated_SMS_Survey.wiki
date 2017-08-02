@@ -85,10 +85,10 @@ Navigate to the Body tab below the request url and enter:
 
 Navigate to the Body tab below the request url and enter: 
 
-'[
+`[
    "+19195555555",
    "+15159999999"
-]'
+]`
 
 ![](http://i.imgur.com/edcmQRZ.png)
 
