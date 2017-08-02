@@ -92,3 +92,13 @@ Navigate to the Body tab below the request url and enter:
 
 ![](http://i.imgur.com/edcmQRZ.png)
 
+
+***
+
+**Get:**
+
+There are 2 GET API calls:
+
+* To display a list of all surveys (names and ids) enter: https://f64f437e.ngrok.io/api/surveys in the postman url as a GET request, or simply enter that in your browser url. 
+
+* To display a specific survey and its results enter: https://f64f437e.ngrok.io/api/survey/{surveyId} in the postman url as a GET request, or simply enter that in your browser url. 
