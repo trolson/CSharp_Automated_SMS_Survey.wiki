@@ -1,5 +1,8 @@
 ## The SMS Automate Survey Application APIs:
 
+***
+
+
 **POST:**
 
 * To do a post request to create a new survey, open postman and change the type to POST. In the URL request field, enter:
@@ -14,7 +17,7 @@ Navigate to the Body tab below the request url and enter:
 }`
 
 ![](http://i.imgur.com/Fqn4uOi.png)
-
+***
 * Additionally, you can do a post to create a new survey and add questions to that survey in the same post. To do this, in the url request field enter: 
 
 <ngrok_url>/api/surveys
@@ -45,7 +48,7 @@ Navigate to the Body tab below the request url and enter:
 }`
 
 ![](http://i.imgur.com/DbVlIyO.png)
-
+***
 * You can also post questions to a survey you created that either has no questions, or to add as additional questions to a survey. To do this, in the url request field enter: 
 
 <ngrok_url>/api/surveys/{surveyId}/questions
