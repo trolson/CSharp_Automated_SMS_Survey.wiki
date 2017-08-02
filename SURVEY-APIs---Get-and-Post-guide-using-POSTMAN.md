@@ -43,3 +43,5 @@ Navigate to the Body tab below the request url and enter:
         }
     ]
 }`
+
+![](http://i.imgur.com/DbVlIyO.png)
