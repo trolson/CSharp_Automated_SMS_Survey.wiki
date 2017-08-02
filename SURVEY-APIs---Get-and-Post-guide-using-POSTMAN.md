@@ -13,6 +13,8 @@ Navigate to the Body tab below the request url and enter:
     "phoneNumber": "survey_phone_number"
 }`
 
+![](http://i.imgur.com/Fqn4uOi.png)
+
 * Additionally, you can do a post to create a new survey and add questions to that survey in the same post. To do this, in the url request field enter: 
 
 <ngrok_url>/api/surveys
