@@ -9,7 +9,7 @@
 Navigate to the Body tab below the request url and enter: 
 
 `{`
-    `"surveyName": "Yo fam this my survey",`
-    `"phoneNumber": "+19197471953"`
+    `"surveyName": "survey_name",`
+    `"phoneNumber": "survey_phone_number"`
 `}`
 
