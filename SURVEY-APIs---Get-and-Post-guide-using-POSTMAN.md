@@ -45,3 +45,30 @@ Navigate to the Body tab below the request url and enter:
 }`
 
 ![](http://i.imgur.com/DbVlIyO.png)
+
+* You can also post questions to a survey you created that either has no questions, or to add as additional questions to a survey. To do this, in the url request field enter: 
+
+<ngrok_url>/api/surveys/{surveyId}/questions
+
+Navigate to the Body tab below the request url and enter: 
+
+`[
+        {
+            "questionText": "question 1",
+            "questionIndex": 0
+        },
+        {
+            "questionText": "question 2",
+            "questionIndex": 1
+        },
+        {
+            "questionText": "question 3",
+            "questionIndex": 2
+        },
+        {
+            "questionText": "question 4",
+            "questionIndex": 3
+        }
+]`
+
+![](http://i.imgur.com/hBkTZkL.png)
